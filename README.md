@@ -1,2 +1,0 @@
-# assetUtils
-houdini asset Utils
